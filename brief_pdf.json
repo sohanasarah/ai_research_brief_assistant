@@ -1,0 +1,11 @@
+{
+  "source_url": "https://arxiv.org/pdf/2005.11401",
+  "source_page": 6,
+  "input_type": "pdf_page_text",
+  "finding": {
+    "method": "extract_finding",
+    "dataset": "MSMARCO",
+    "metric": "BLEU-1",
+    "score": 66.1
+  }
+}

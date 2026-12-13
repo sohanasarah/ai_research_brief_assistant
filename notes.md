@@ -23,3 +23,20 @@ Dataset: MSMARCO
 Metric: Rouge-L
 Scores: 40.8 versus 38.2
 Source: Table 2, PDF page 6
+
+
+## Day 2 — PDF extraction experiment
+
+Command: python extract.py
+Output: brief_pdf_header_retry.json
+
+Result: RAG-Sequence, MSMARCO, BLEU-1, 44.2, PDF page 6.
+
+Earlier attempts returned 66.1 and 14.7.
+After isolating Table 2 and making column names explicit,
+the output matched my reference claim.
+
+Lesson: Pydantic validates structure and types, not factual accuracy.
+
+Limitation: Tested on one development example.
+Parsing rules and prompt are specific to this paper.
